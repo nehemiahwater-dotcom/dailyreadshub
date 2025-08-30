@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Daily Reads Hub</title>
+  <style>
+    :root{--bg:#0b1220;--card:#0f1b2d;--text:#e8eef9;--muted:#a0b0c8;--accent:#4f8cff;--r:16px}
+    *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,Arial}
+    .wrap{max-width:900px;margin:0 auto;padding:16px}
+    header h1{margin:6px 0 2px} .tag{color:var(--muted);margin:0}
+    .card{background:var(--card);border-radius:var(--r);padding:18px;margin:14px 0}
+    a.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:10px 14px;border-radius:12px}
+    .muted{color:var(--muted)} .prose{line-height:1.65}
+    @media(max-width:600px){.prose{font-size:1rem}}
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <h1>Daily Reads Hub</h1>
+    <p class="tag">Short reads posted every day. Fun, simple, easy to enjoy.</p>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <h2>Today’s Story</h2>
+      <article class="prose">
+        <p><em>Day 1 — The Message I Didn’t Send</em></p>
+        <p>I typed it three times and erased it twice… (put your story here, 300–600 words).</p>
+      </article>
+    </section>
+
+    <section class="card">
+      <h3>Support (optional)</h3>
+      <p class="muted">If you like the stories and want to help keep it going:</p>
+      <a class="btn" href="https://cash.app/$YourTag" target="_blank" rel="noopener">☕ Tip $5</a>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <p class="muted">© <span id="y"></span> Daily Reads Hub</p>
+  </footer>
+  <script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>
